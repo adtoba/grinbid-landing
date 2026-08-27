@@ -1,7 +1,16 @@
+import Image from "next/image";
+
 export function Cta() {
   return (
     <section id="download" className="bg-primary py-24">
       <div className="mx-auto max-w-6xl px-6 text-center">
+        <Image
+          src="/logo.png"
+          alt="Grinbid logo"
+          width={64}
+          height={64}
+          className="mx-auto mb-6 rounded-xl"
+        />
         <h2 className="text-3xl font-bold tracking-tight text-white md:text-4xl">
           Ready to start trading?
         </h2>

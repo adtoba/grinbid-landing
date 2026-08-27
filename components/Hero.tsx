@@ -1,3 +1,5 @@
+import { Logo } from "@/components/Logo";
+
 export function Hero() {
   return (
     <section className="relative overflow-hidden pt-16">
@@ -6,6 +8,7 @@ export function Hero() {
       <div className="absolute -bottom-32 -left-32 -z-10 h-96 w-96 rounded-full bg-primary/5 blur-3xl" />
 
       <div className="mx-auto flex max-w-6xl flex-col items-center px-6 py-24 text-center md:py-32">
+        <Logo size="lg" showWordmark={false} className="mb-8" />
         <span className="mb-6 inline-block rounded-full border border-secondary/30 bg-secondary/10 px-4 py-1.5 text-sm font-medium text-secondary">
           Your social marketplace
         </span>

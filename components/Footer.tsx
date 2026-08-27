@@ -1,3 +1,5 @@
+import { Logo } from "@/components/Logo";
+
 export function Footer() {
   const year = new Date().getFullYear();
 
@@ -6,8 +8,8 @@ export function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-6">
         <div className="flex flex-col items-start justify-between gap-8 sm:flex-row sm:items-start">
           <div className="max-w-sm space-y-3">
-            <a href="#" className="text-lg font-bold tracking-tight text-primary">
-              Grin<span className="text-secondary">bid</span>
+            <a href="#" aria-label="Grinbid home">
+              <Logo size="sm" />
             </a>
             <p className="text-sm leading-relaxed text-muted">
               52 Omorinre Johnson, Lekki Phase 1,

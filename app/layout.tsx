@@ -9,16 +9,36 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://grinbid.com"),
   title: "Grinbid — Buy for Less, Sell for Free",
   description:
     "Your social marketplace for buying and selling. Shop electronics, fashion, and more with secure payments and buyer protection.",
   keywords: ["marketplace", "buy", "sell", "Grinbid", "Nigeria", "social commerce"],
+  icons: {
+    icon: "/app-icon.png",
+    apple: "/app-icon.png",
+  },
   openGraph: {
     title: "Grinbid — Buy for Less, Sell for Free",
     description:
       "Your social marketplace for buying and selling with secure payments and trusted escrow.",
     siteName: "Grinbid",
     type: "website",
+    images: [
+      {
+        url: "/app-icon.png",
+        width: 512,
+        height: 512,
+        alt: "Grinbid",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "Grinbid — Buy for Less, Sell for Free",
+    description:
+      "Your social marketplace for buying and selling with secure payments and trusted escrow.",
+    images: ["/app-icon.png"],
   },
 };
 
