@@ -18,7 +18,7 @@ export function Hero() {
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted md:text-xl">
           Discover endless deals on electronics, fashion, and more. Secure
-          payments, buyer protection, and trusted escrow — all in one app.
+          payments and buyer protection — all in one app.
         </p>
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <a

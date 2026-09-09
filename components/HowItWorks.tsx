@@ -12,7 +12,7 @@ const steps = [
   {
     step: "03",
     title: "Buy & sell with confidence",
-    description: "Chat, pay securely, and complete transactions with escrow protection.",
+    description: "Chat, pay securely, and complete transactions with buyer protection.",
   },
 ];
 

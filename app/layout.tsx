@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Grinbid — Buy for Less, Sell for Free",
     description:
-      "Your social marketplace for buying and selling with secure payments and trusted escrow.",
+      "Your social marketplace for buying and selling with secure payments and buyer protection.",
     siteName: "Grinbid",
     type: "website",
     images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary",
     title: "Grinbid — Buy for Less, Sell for Free",
     description:
-      "Your social marketplace for buying and selling with secure payments and trusted escrow.",
+      "Your social marketplace for buying and selling with secure payments and buyer protection.",
     images: ["/app-icon.png"],
   },
 };
