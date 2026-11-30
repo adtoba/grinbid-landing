@@ -41,3 +41,11 @@ Colors and copy are aligned with the Grinbid Flutter app:
 - Primary: `#0F172A`
 - Secondary: `#FF9F29`
 - Tagline: *Buy for Less, Sell for Free*
+
+## Seller plans page (`/subscribe`)
+
+Seller plans are sold only here, never in the mobile apps (App Store 3.1.1 / Google Play Payments policy). The page signs sellers in (password or a one-time email link), takes their ID/CAC details, and takes payment through Monnify or the Grinbid wallet via the Grinbid API.
+
+- API base: `NEXT_PUBLIC_API_BASE_URL` (default `https://api.grinbid.com/api/v1`), set at build time.
+- The static export writes `out/subscribe.html`; make sure the host serves it at `/subscribe`.
+- ID/CAC images are uploaded straight to the storage bucket with presigned URLs, so the bucket's CORS must allow `PUT` from this site's origin.

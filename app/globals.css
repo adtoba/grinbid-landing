@@ -31,4 +31,110 @@ body {
 
 html {
   scroll-behavior: smooth;
+  /* No sideways scrolling on phones, on any page. */
+  overflow-x: clip;
+}
+
+/* ---------- Seller plan page (/subscribe): the Grinbid app's own colours
+   (lib/presentation/styles/theme.dart + app_colors.dart), light and dark.
+   Like the app: plain background, flat grey fills, no borders or shadows. */
+.gb {
+  --gb-bg: #ffffff;          /* scaffold background */
+  --gb-surface: #ffffff;     /* panels, selected chips */
+  --gb-surface2: #f4f4f5;    /* cards and inputs (AppTheme.lightFill) */
+  --gb-surface3: #e4e4e7;    /* icon tiles inside a fill */
+  --gb-border: rgba(18, 36, 31, 0.1);
+  --gb-text: #1a2b23;
+  --gb-dim: #5c6b62;
+  --gb-faint: #98a69c;
+  --gb-gold: #e86a00;
+  --gb-on-gold: #ffffff;
+  --gb-coral: #d8431f;
+  --gb-green: #1e9e63;
+  --gb-glow: rgba(232, 106, 0, 0.12);
+  --gb-shadow: rgba(232, 106, 0, 0.28);
+  background: var(--gb-bg);
+  color: var(--gb-text);
+  font-family: var(--font-gb), system-ui, sans-serif;
+  font-feature-settings: "cv11", "ss01";
+  color-scheme: light;
+  /* Never let anything push the page wider than the screen. "clip" (unlike
+     "hidden") keeps the sticky header working. */
+  overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+@media (prefers-color-scheme: dark) {
+  .gb {
+    --gb-bg: #0c0c0e;
+    --gb-surface: #0c0c0e;
+    --gb-surface2: #151517;
+    --gb-surface3: #232328;
+    --gb-border: rgba(244, 242, 237, 0.09);
+    --gb-text: #f4f2ed;
+    --gb-dim: #9c9c96;
+    --gb-faint: #63635e;
+    --gb-on-gold: #2a1200;
+    --gb-coral: #ff5a36;
+    --gb-green: #3dd68c;
+    --gb-glow: rgba(232, 106, 0, 0.14);
+    --gb-shadow: rgba(232, 106, 0, 0.3);
+    color-scheme: dark;
+  }
+}
+
+@theme inline {
+  --color-gb-bg: var(--gb-bg);
+  --color-gb-surface: var(--gb-surface);
+  --color-gb-surface2: var(--gb-surface2);
+  --color-gb-surface3: var(--gb-surface3);
+  --color-gb-border: var(--gb-border);
+  --color-gb-text: var(--gb-text);
+  --color-gb-dim: var(--gb-dim);
+  --color-gb-faint: var(--gb-faint);
+  --color-gb-gold: var(--gb-gold);
+  --color-gb-on-gold: var(--gb-on-gold);
+  --color-gb-coral: var(--gb-coral);
+  --color-gb-green: var(--gb-green);
+  --color-gb-glow: var(--gb-glow);
+}
+
+/* The step panel: flat on phones (like an app screen), a bordered sheet on
+   wider screens. */
+@media (min-width: 640px) {
+  .gb-card {
+    background: var(--gb-surface);
+    border: 1px solid var(--gb-border);
+  }
+}
+
+/* Inputs: grey fill, no border, orange outline when focused (app's
+   InputDecorationTheme). */
+.gb-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1.5px solid transparent;
+  background-color: var(--gb-surface2);
+  padding: 0.75rem 0.9rem;
+  /* 16px or more: iPhone Safari zooms into smaller fields on focus, which
+     leaves the page zoomed in and scrolling sideways. */
+  font-size: 16px;
+  color: var(--gb-text);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.gb-input::placeholder { color: var(--gb-faint); }
+.gb-input:focus { border-color: var(--gb-gold); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .gb-enter { animation: gb-enter 0.45s cubic-bezier(0.16, 1, 0.3, 1) both; }
+  .gb-pulse { animation: gb-pulse 1.4s ease-in-out infinite; }
+}
+@keyframes gb-enter {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes gb-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
 }
