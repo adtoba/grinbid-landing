@@ -1,10 +1,23 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { Logo } from "@/components/Logo";
+import localFont from "next/font/local";
 import { SubscribeClient } from "./SubscribeClient";
 
+// Inter, the Grinbid app's font, self-hosted (latin subset) so the page
+// looks like the app and doesn't depend on Google Fonts.
+const inter = localFont({
+  variable: "--font-gb",
+  display: "swap",
+  src: [
+    { path: "./fonts/Inter-Regular.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Inter-Medium.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/Inter-SemiBold.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/Inter-Bold.woff2", weight: "700", style: "normal" },
+    { path: "./fonts/Inter-ExtraBold.woff2", weight: "800", style: "normal" },
+  ],
+});
+
 export const metadata: Metadata = {
-  title: "Seller plans — Grinbid",
+  title: "Seller plans - Grinbid",
   description:
     "Sell more on Grinbid. Seller plans give you more active listings, ID verification and a Verified badge, priority payouts and seller tools.",
   robots: { index: true, follow: true },
@@ -12,25 +25,8 @@ export const metadata: Metadata = {
 
 export default function SubscribePage() {
   return (
-    <div className="min-h-screen bg-surface">
-      <header className="border-b border-border bg-white">
-        <div className="mx-auto flex h-16 max-w-3xl items-center justify-between px-4 sm:px-6">
-          <Link href="/" aria-label="Grinbid home">
-            <Logo size="sm" />
-          </Link>
-          <span className="text-sm font-medium text-muted">Seller plans</span>
-        </div>
-      </header>
-      <main className="mx-auto max-w-3xl px-4 py-8 sm:px-6 sm:py-12">
-        <SubscribeClient />
-      </main>
-      <footer className="mx-auto max-w-3xl px-4 pb-10 text-xs leading-relaxed text-muted sm:px-6">
-        Questions? Email{" "}
-        <a className="underline" href="mailto:contact@grinbid.com">
-          contact@grinbid.com
-        </a>
-        . Grinbid · Lagos, Nigeria
-      </footer>
+    <div className={`${inter.variable} gb flex min-h-[100dvh] flex-1 flex-col antialiased`}>
+      <SubscribeClient />
     </div>
   );
 }
