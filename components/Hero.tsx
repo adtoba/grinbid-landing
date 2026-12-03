@@ -13,8 +13,8 @@ export function Hero() {
           Your social marketplace
         </span>
         <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight text-primary md:text-6xl">
-          Buy for Less,{" "}
-          <span className="text-secondary">Sell for Free</span>
+          Buy safely,{" "}
+          <span className="text-secondary">Sell freely</span>
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted md:text-xl">
           Discover endless deals on electronics, fashion, and more. Secure
