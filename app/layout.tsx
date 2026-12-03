@@ -10,7 +10,7 @@ const roboto = Roboto({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://grinbid.com"),
-  title: "Grinbid — Buy for Less, Sell for Free",
+  title: "Grinbid: Buy safely, Sell freely",
   description:
     "Your social marketplace for buying and selling. Shop electronics, fashion, and more with secure payments and buyer protection.",
   keywords: ["marketplace", "buy", "sell", "Grinbid", "Nigeria", "social commerce"],
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     apple: "/app-icon.png",
   },
   openGraph: {
-    title: "Grinbid — Buy for Less, Sell for Free",
+    title: "Grinbid: Buy safely, Sell freely",
     description:
       "Your social marketplace for buying and selling with secure payments and buyer protection.",
     siteName: "Grinbid",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Grinbid — Buy for Less, Sell for Free",
+    title: "Grinbid: Buy safely, Sell freely",
     description:
       "Your social marketplace for buying and selling with secure payments and buyer protection.",
     images: ["/app-icon.png"],

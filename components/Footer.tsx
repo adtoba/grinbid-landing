@@ -25,10 +25,10 @@ export function Footer() {
           </div>
 
           <div className="flex gap-6 text-sm text-muted">
-            <a href="#" className="transition-colors hover:text-primary">
+            <a href="/privacy" className="transition-colors hover:text-primary">
               Privacy
             </a>
-            <a href="#" className="transition-colors hover:text-primary">
+            <a href="/terms" className="transition-colors hover:text-primary">
               Terms
             </a>
             <a
