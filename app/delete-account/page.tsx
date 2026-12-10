@@ -60,7 +60,7 @@ const sections: LegalSection[] = [
     title: "What we delete",
     body: (
       <ul>
-        <li>Your name, email address, phone number, address and NIN</li>
+        <li>Your name, email address, phone number and address from your profile</li>
         <li>Your active listings, favourites and cart</li>
         <li>Saved bank accounts, delivery settings and any saved card</li>
         <li>Your notifications and the people you&apos;ve blocked</li>
@@ -72,8 +72,10 @@ const sections: LegalSection[] = [
     title: "What we keep",
     body: (
       <p>
-        Records of completed orders and payments are kept for as long as Nigerian law requires, without your name or
-        contact details. Messages you sent stay visible to the people you sent them to, marked as from &quot;Deleted
+        Identity verification details (your NIN and any ID or business documents) are moved to a restricted record and
+        kept for 5 years, as financial and anti-money-laundering rules require, then deleted. Your selfie is deleted
+        straight away. Records of completed orders and payments are kept for 6 years, without your name or contact
+        details. Messages you sent stay visible to the people you sent them to, marked as from &quot;Deleted
         user&quot;. Ratings you left stay on the seller&apos;s profile, also under &quot;Deleted user&quot;. See our{" "}
         <a href="/privacy">Privacy Policy</a>.
       </p>
