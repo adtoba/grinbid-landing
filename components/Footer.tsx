@@ -31,6 +31,9 @@ export function Footer() {
             <a href="/terms" className="transition-colors hover:text-primary">
               Terms
             </a>
+            <a href="/delete-account" className="transition-colors hover:text-primary">
+              Delete account
+            </a>
             <a
               href="mailto:contact@grinbid.com"
               className="transition-colors hover:text-primary"
